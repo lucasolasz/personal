@@ -143,7 +143,7 @@ export default function Treinos() {
           <button
             key={dia}
             onClick={() => setSelectedDay(dia)}
-            className={`px-4 py-2 rounded-lg transition-all font-semibold ${
+            className={`px-4 py-2 rounded-lg transition-all font-semibold cursor-pointer active:shadow-inner ${
               selectedDay === dia
                 ? "bg-emerald-500 text-white"
                 : "bg-gray-700 hover:bg-gray-600"

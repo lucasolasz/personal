@@ -49,6 +49,7 @@ export default function Treinos() {
         },
       ],
       aerobico: "Esteira de 25 a 30 min a 140 bpm durante todo o tempo",
+      circuito: undefined,
     },
     terca: {
       titulo: "Terça / Sexta – Membros Superiores",
@@ -100,6 +101,7 @@ export default function Treinos() {
         },
       ],
       aerobico: "Esteira de 25 a 30 min a 140 bpm durante todo o tempo",
+      circuito: undefined,
     },
     quarta: {
       titulo: "Quarta-Feira – Descanso Ativo",
